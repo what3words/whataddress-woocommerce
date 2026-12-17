@@ -1,5 +1,5 @@
 === Swiftcomplete for WooCommerce ===
-Contributors: Swiftcomplete
+Contributors: what3words
 Tags: Swiftcomplete, address validator, what3words, WooCommerce, autocomplete
 Requires at least: 5.0
 Tested up to: 6.9
