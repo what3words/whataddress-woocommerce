@@ -19,11 +19,11 @@ defined('ABSPATH') || exit;
                 WooCommerce.</p>
             <p class="whataddress-text-xm">Before you can use the whataddress plugin, you will need to get an API
                 key.</p>
-            <a href="https://www.swiftcomplete.com/account/register/" target="_blank" class="button button-primary">Get
+            <a href="https://console.what3words.com/products/whataddress" target="_blank" class="button button-primary">Get
                 an API key</a>
             <div style="display: none;" id="whataddress-existing-integration-instructions">
                 <p class="whataddress-text-xm">If you encounter any unexpected behaviour with the plugin, please
-                    contact us at <a href="mailto:support@swiftcomplete.com">support@swiftcomplete.com</a> and we'll be
+                    contact us at <a href="mailto:support@what3words.com">support@what3words.com</a> and we'll be
                     happy to help you.</p>
             </div>
         </div>

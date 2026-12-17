@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: whataddress for WooCommerce
- * Plugin URI: https://swiftcomplete.notion.site/Swiftcomplete-WooCommerce-plugin-for-SwiftLookup-1a466db17f3b8018bc4ce65f85f6c852
+ * Plugin URI: https://developer.what3words.com/tutorial/whataddress-autocomplete-woocommerce
 * Version: 2.1.0
  * Description: whataddress Plugin for WooCommerce
  * Author: whataddress
- * Author URI: https://www.swiftcomplete.com
+ * Author URI: https://what3words.com/whataddress
  * Requires at least: 5.0
  * Requires PHP: 7.2
  * WC requires at least: 5.7.1

@@ -41,14 +41,14 @@ You can download the whataddress plugin from the [WordPress Plugins site](https:
 = More about what3words =
 
 Find our full developer documentation here:
-[https://swiftcomplete.notion.site/Swiftcomplete-WooCommerce-plugin-for-SwiftLookup](https://swiftcomplete.notion.site/Swiftcomplete-WooCommerce-plugin-for-SwiftLookup-1a466db17f3b8018bc4ce65f85f6c852)
+[https://developer.what3words.com/tutorial/whataddress-autocomplete-woocommerce](https://developer.what3words.com/tutorial/whataddress-autocomplete-woocommerce)
 
 You can learn more about our privacy policy here:
-[https://www.swiftcomplete.com/privacy/](https://www.swiftcomplete.com/privacy/)
+[https://what3words.com/whataddress/privacy](https://what3words.com/whataddress/privacy)
 
 = Get in touch with us =
 
-Have any questions? Want to learn more about how the whataddress plugin works? Get in touch with us at [support@swiftcomplete.com](mailto:support@swiftcomplete.com).
+Have any questions? Want to learn more about how the whataddress plugin works? Get in touch with us at [support@what3words.com](mailto:support@what3words.com).
 
 == Screenshots ==
 
