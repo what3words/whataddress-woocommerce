@@ -161,10 +161,10 @@ const sc_control = {
      * @param {string} addressType - 'billing' or 'shipping'
      */
     destroy(addressType) {
-        if (swiftcomplete.controls?.[addressType]) {
-            const container = swiftcomplete.controls[addressType].container;
+        if (whataddress.controls?.[addressType]) {
+            const container = whataddress.controls[addressType].container;
             container?.remove();
-            delete swiftcomplete.controls[addressType];
+            delete whataddress.controls[addressType];
         }
     },
 
@@ -179,7 +179,7 @@ const sc_control = {
         this.destroy(addressType);
 
         const placeholder = settings[`${addressType}_placeholder`];
-        swiftcomplete.controls[addressType] = new swiftcomplete.SwiftLookup({
+        whataddress.controls[addressType] = new whataddress.AddressAutocomplete({
             key: settings.api_key,
             searchFor: settings.search_for,
             field: autocompleteField,
@@ -192,7 +192,7 @@ const sc_control = {
         });
 
         if (settings.bias_towards) {
-            swiftcomplete.controls[addressType].biasTowards(settings.bias_towards);
+            whataddress.controls[addressType].biasTowards(settings.bias_towards);
         }
     },
 
@@ -212,8 +212,8 @@ const sc_control = {
 
         this.create(addressType, settings, autocompleteField, populateLineFormat);
 
-        if (countryCode && swiftcomplete.controls[addressType]) {
-            swiftcomplete.controls[addressType].setCountries(countryCode);
+        if (countryCode && whataddress.controls[addressType]) {
+            whataddress.controls[addressType].setCountries(countryCode);
         }
     },
 };
@@ -346,7 +346,7 @@ const sc_field_visibility = {
      * @param {boolean} isBlocks - Whether this is blocks checkout
      */
     update(addressType, addressFields, hideFields, countryCode, isBlocks) {
-        const control = swiftcomplete.controls[addressType];
+        const control = whataddress.controls[addressType];
         if (!control) {
             return;
         }
@@ -586,7 +586,7 @@ const sc_country = {
 };
 
 function initializeControl(addressType, settings, autocompleteField) {
-    if (swiftcomplete.controls?.[addressType]) {
+    if (whataddress.controls?.[addressType]) {
         return;
     }
     const isBlocks = settings.isBlocks;
@@ -604,7 +604,7 @@ function initializeControl(addressType, settings, autocompleteField) {
         sc_control.create(addressType, settings, autocompleteField, populateLineFormat);
 
         autocompleteField.addEventListener(
-            'swiftcomplete:swiftlookup:selected',
+            'whataddress:addressautocomplete:selected',
             (e) => {
                 sc_select_handler.handleSelected(e, addressType, buildAddressFields);
             },
@@ -612,7 +612,7 @@ function initializeControl(addressType, settings, autocompleteField) {
         );
 
         autocompleteField.addEventListener(
-            'swiftcomplete:swiftlookup:manualentry',
+            'whataddress:addressautocomplete:manualentry',
             () => {
                 sc_select_handler.handleManualEntry(addressType, buildAddressFields);
             },
@@ -789,7 +789,7 @@ const sc_blocks_component_loader = {
             if (!addressType) {
                 return;
             }
-            if (swiftcomplete.controls?.[addressType]) {
+            if (whataddress.controls?.[addressType]) {
                 return;
             }
             if (this.pendingAddressTypes.has(addressType)) {
@@ -850,7 +850,7 @@ const sc_blocks_component_loader = {
                             const billingForm = block?.querySelector(
                                 '#billing.wc-block-components-address-form'
                             );
-                            if (!billingForm && swiftcomplete.controls?.billing) {
+                            if (!billingForm && whataddress.controls?.billing) {
                                 sc_control.destroy('billing');
                             }
                             try {
@@ -891,13 +891,13 @@ function loadWhatAddressComponent(config) {
 
 function setupLocationBiasedSearch(key) {
     const field = document.getElementById('whataddress_bias_towards');
-    swiftcomplete.controls["Places search"] = new swiftcomplete.SwiftLookup({
+    whataddress.controls["Places search"] = new whataddress.AddressAutocomplete({
         field,
         key,
         searchFor: ""
     });
     const biasTowards = document.getElementById('whataddress_bias_towards_lat_lon');
-    field.addEventListener('swiftcomplete:swiftlookup:selected', function (e) {
+    field.addEventListener('whataddress:addressautocomplete:selected', function (e) {
         if (biasTowards) {
             biasTowards.value = e.detail.result.geometry.centre.lat + ',' + e.detail.result.geometry.centre.lon;
         }

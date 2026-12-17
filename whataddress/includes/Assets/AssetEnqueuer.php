@@ -297,7 +297,7 @@ class AssetEnqueuer
         if (!wp_script_is($handle, 'enqueued')) {
             wp_enqueue_script(
                 $handle,
-                'https://assets.swiftcomplete.com/js/swiftlookup.js',
+                'https://assets.whataddress.what3words.com/js/whataddress.js',
                 $deps,
                 $this->version,
                 true
