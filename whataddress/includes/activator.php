@@ -141,11 +141,13 @@ class Activator
   /**
    * Copy the Swiftcomplete plugin's settings, so merchants moving over keep their setup.
    * Only runs while whataddress has no settings of its own; the Swiftcomplete option is left as it is.
+   * The API key is left out: Swiftcomplete keys don't work with the whataddress API, so merchants enter a new one.
    */
   private static function import_swiftcomplete_settings()
   {
     $settings = get_option('swiftcomplete_settings');
     if (is_array($settings) && false === get_option('whataddress_settings')) {
+      unset($settings['api_key']);
       add_option('whataddress_settings', $settings);
     }
   }
