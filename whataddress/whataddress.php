@@ -56,6 +56,13 @@ if (!function_exists('whataddress_init')) {
    */
   function whataddress_init()
   {
+    // Both plugins add the same checkout fields and declare the same JS globals, so running both breaks checkout.
+    // SWIFTCOMPLETE_VERSION is defined by Swiftcomplete 2.x, swiftcomplete_api_key() by 1.x.
+    if (defined('SWIFTCOMPLETE_VERSION') || function_exists('swiftcomplete_api_key')) {
+      add_action('admin_notices', 'whataddress_swiftcomplete_active_notice');
+      return null;
+    }
+
     if (!class_exists('\WhatAddress\Core\Plugin')) {
       if (function_exists('error_log')) {
         // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Intentional error logging for corrupted plugin state.
@@ -73,6 +80,23 @@ if (!function_exists('whataddress_init')) {
       }
       return null;
     }
+  }
+}
+
+if (!function_exists('whataddress_swiftcomplete_active_notice')) {
+  /**
+   * Admin notice shown while the Swiftcomplete plugin is active
+   */
+  function whataddress_swiftcomplete_active_notice()
+  {
+    if (!current_user_can('activate_plugins')) {
+      return;
+    }
+    ?>
+    <div class="notice notice-warning">
+      <p><?php esc_html_e('whataddress for WooCommerce is paused while Swiftcomplete for WooCommerce is active. Deactivate Swiftcomplete to start using whataddress.', 'whataddress'); ?></p>
+    </div>
+    <?php
   }
 }
 
