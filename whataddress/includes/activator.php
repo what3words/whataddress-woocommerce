@@ -102,6 +102,8 @@ class Activator
         );
       }
 
+      self::import_swiftcomplete_settings();
+
       update_option('whataddress_activated', time());
       update_option('whataddress_version', WHATADDRESS_VERSION);
       self::log_error('ACTIVATION_SUCCESS', 'Plugin activated successfully');
@@ -134,6 +136,18 @@ class Activator
       );
     }
 
+  }
+
+  /**
+   * Copy the Swiftcomplete plugin's settings, so merchants moving over keep their setup.
+   * Only runs while whataddress has no settings of its own; the Swiftcomplete option is left as it is.
+   */
+  private static function import_swiftcomplete_settings()
+  {
+    $settings = get_option('swiftcomplete_settings');
+    if (is_array($settings) && false === get_option('whataddress_settings')) {
+      add_option('whataddress_settings', $settings);
+    }
   }
 
   /**
