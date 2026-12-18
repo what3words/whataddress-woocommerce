@@ -36,6 +36,23 @@ class FieldConstants
     public const WC_SHIPPING_META_PREFIX = '_wc_shipping/';
 
     /**
+     * Billing meta keys the Swiftcomplete plugin saved what3words values under, read as a fallback
+     */
+    public const SWIFTCOMPLETE_BILLING_WHAT3WORDS_META_KEYS = array(
+        '_billing_swiftcomplete_what3words',
+        '_wc_billing/swiftcomplete-what3words',
+    );
+
+    /**
+     * Shipping meta keys the Swiftcomplete plugin saved what3words values under, read as a fallback
+     */
+    public const SWIFTCOMPLETE_SHIPPING_WHAT3WORDS_META_KEYS = array(
+        'swiftcomplete_what3words',
+        '_shipping_swiftcomplete_what3words',
+        '_wc_shipping/swiftcomplete-what3words',
+    );
+
+    /**
      * Get billing meta key for non-blocks checkout
      *
      * @return string

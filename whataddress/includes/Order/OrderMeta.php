@@ -88,9 +88,35 @@ class OrderMeta
             $shipping_value = $order->get_meta(FieldConstants::get_blocks_shipping_what3words_meta_key(), true);
         }
 
+        if (empty($billing_value)) {
+            $billing_value = $this->first_meta_value($order, FieldConstants::SWIFTCOMPLETE_BILLING_WHAT3WORDS_META_KEYS);
+        }
+
+        if (empty($shipping_value)) {
+            $shipping_value = $this->first_meta_value($order, FieldConstants::SWIFTCOMPLETE_SHIPPING_WHAT3WORDS_META_KEYS);
+        }
+
         return array(
             'billing' => $billing_value ?: '',
             'shipping' => $shipping_value ?: '',
         );
+    }
+
+    /**
+     * Get the first non-empty meta value from a list of keys
+     *
+     * @param \WC_Order $order Order object
+     * @param string[]  $keys  Meta keys, in the order to try them
+     * @return string
+     */
+    private function first_meta_value(\WC_Order $order, array $keys): string
+    {
+        foreach ($keys as $key) {
+            $value = $order->get_meta($key, true);
+            if (!empty($value)) {
+                return $value;
+            }
+        }
+        return '';
     }
 }

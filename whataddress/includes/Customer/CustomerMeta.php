@@ -56,8 +56,10 @@ class CustomerMeta
             $billing_key = FieldConstants::get_billing_what3words_meta_key();
             $shipping_key = FieldConstants::get_shipping_what3words_meta_key();
 
-            $billing_value = get_user_meta($user_id, $billing_key, true);
-            $shipping_value = get_user_meta($user_id, $shipping_key, true);
+            $billing_value = get_user_meta($user_id, $billing_key, true)
+                ?: $this->first_user_meta_value($user_id, FieldConstants::SWIFTCOMPLETE_BILLING_WHAT3WORDS_META_KEYS);
+            $shipping_value = get_user_meta($user_id, $shipping_key, true)
+                ?: $this->first_user_meta_value($user_id, FieldConstants::SWIFTCOMPLETE_SHIPPING_WHAT3WORDS_META_KEYS);
 
             $billing_value = $billing_value ? sanitize_text_field($billing_value) : '';
             $shipping_value = $shipping_value ? sanitize_text_field($shipping_value) : '';
@@ -67,5 +69,23 @@ class CustomerMeta
             'billing' => $billing_value,
             'shipping' => $shipping_value,
         );
+    }
+
+    /**
+     * Get the first non-empty user meta value from a list of keys
+     *
+     * @param int      $user_id User ID
+     * @param string[] $keys    Meta keys, in the order to try them
+     * @return string
+     */
+    private function first_user_meta_value(int $user_id, array $keys): string
+    {
+        foreach ($keys as $key) {
+            $value = get_user_meta($user_id, $key, true);
+            if (!empty($value)) {
+                return $value;
+            }
+        }
+        return '';
     }
 }
