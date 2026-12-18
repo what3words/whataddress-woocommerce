@@ -3,7 +3,7 @@ Contributors: what3words
 Tags: whataddress, address validator, what3words, WooCommerce, autocomplete
 Requires at least: 5.0
 Tested up to: 6.9
-Stable tag: 2.1.0
+Stable tag: 1.0.0
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
@@ -60,41 +60,6 @@ Have any questions? Want to learn more about how the whataddress plugin works? G
 
 == Changelog ==
 
-= 2.1.0 =
+= 1.0.0 =
 
-* Added configurable address field formats — choose which address components fill Address line 1, Address line 2, Company, and City from a new "Advanced" section in the plugin settings (defaults unchanged; works on classic and block-based checkout)
-
-= 2.0.2 =
-
-* Added WordPress.org plugin icon and banner assets
-
-= 2.0.1 =
-
-* Hardened checkout and admin order handling (nonces, capabilities, escaping) per WordPress.org plugin guidelines
-* Moved settings help styling to enqueued CSS; fixed plugin URL and asset version consistency
-
-= 2.0.0 =
-
-* Added activation/deactivation hooks with comprehensive error handling
-* Automatically deactivate when fatal error occurs
-* Improved WooCommerce dependency checks with multiple safety layers
-* Improved source code organization
-* Enhanced safety checks throughout the plugin to prevent WordPress crashes
-* Implemented template system for better HTML separation
-* Blocks checkout fields
-
-= 1.0.10 =
-* Fixed issue where an address couldn't be selected if certain fields did not exist
-
-= 1.0.9 =
-* Fixed issue if what3words is disabled
-
-= 1.0.8 =
-* Update the latest swiftlookup.js
-
-= 1.0.7 =
-* Added check for address coverage when showing or hiding fields
-
-= 1.0.6 =
-* Remove invalid field validation on successful address population
-
+* Initial release (formerly Swiftcomplete for WooCommerce)

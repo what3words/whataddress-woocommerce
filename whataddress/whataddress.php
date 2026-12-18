@@ -2,7 +2,7 @@
 /**
  * Plugin Name: whataddress for WooCommerce
  * Plugin URI: https://developer.what3words.com/tutorial/whataddress-autocomplete-woocommerce
-* Version: 2.1.0
+* Version: 1.0.0
  * Description: whataddress Plugin for WooCommerce
  * Author: whataddress
  * Author URI: https://what3words.com/whataddress
@@ -19,7 +19,7 @@
 defined('ABSPATH') || exit;
 
 if (!defined('WHATADDRESS_VERSION')) {
-  define('WHATADDRESS_VERSION', '2.1.0');
+  define('WHATADDRESS_VERSION', '1.0.0');
 }
 
 if (!defined('WHATADDRESS_PLUGIN_FILE')) {
