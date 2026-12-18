@@ -9,7 +9,7 @@ services:
         WOOCOMMERCE_VERSION: $WOOCOMMERCE_VERSION
         WORDPRESS_VERSION: $WORDPRESS_VERSION
         PHP_VERSION: $PHP_VERSION
-    container_name: swiftcomplete-wp
+    container_name: whataddress-wp
     healthcheck:
       test: ['CMD', 'curl', '-f', 'http://localhost:80']
       interval: 10s
@@ -27,7 +27,7 @@ services:
         define('DISABLE_WP_CRON', 'true');
     volumes:
       - ./test/wordpress:/var/www/html
-      - ./swiftcomplete:/var/www/html/wp-content/plugins/swiftcomplete
+      - ./whataddress:/var/www/html/wp-content/plugins/whataddress
     ports:
       - 8081:80
     depends_on:
@@ -42,7 +42,7 @@ services:
       target: setup-woocommerce
       args:
         PHP_VERSION: $PHP_VERSION
-    container_name: swiftcomplete-wp-setup
+    container_name: whataddress-wp-setup
     depends_on:
       app:
         condition: service_healthy
@@ -54,7 +54,7 @@ services:
       WORDPRESS_DB_NAME: wordpress
       WORDPRESS_DB_USER: wordpress
       WORDPRESS_DB_PASSWORD: wordpress
-      WORDPRESS_WEBSITE_TITLE: 'swiftcomplete'
+      WORDPRESS_WEBSITE_TITLE: 'whataddress'
       WORDPRESS_WEBSITE_URL: 'http://localhost:8081'
       WORDPRESS_WEBSITE_URL_WITHOUT_HTTP: 'localhost:8081'
       WORDPRESS_WEBSITE_POST_URL_STRUCTURE: '/%year%/%monthnum%/%day%/%postname%/'
@@ -66,7 +66,7 @@ services:
   mysql:
     platform: linux/amd64
     image: mysql:5.7
-    container_name: swiftcomplete-wpdb
+    container_name: whataddress-wpdb
     healthcheck:
       test: ['CMD', 'mysqladmin', 'ping', '-h', 'localhost', '-pwordpress']
       interval: 5s

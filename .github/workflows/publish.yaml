@@ -1,4 +1,4 @@
-name: Publish Swiftcomplete to SVN
+name: Publish whataddress to SVN
 
 on:
   workflow_call:
@@ -33,12 +33,12 @@ jobs:
           echo "VERSION=$VERSION" >> $GITHUB_ENV
       - name: Update version
         run: |
-          sed -i "s/^\s*\* Version:.*/\* Version: $VERSION/" swiftcomplete/swiftcomplete.php
-          sed -i "s/define('SWIFTCOMPLETE_VERSION', '[^']*');/define('SWIFTCOMPLETE_VERSION', '$VERSION');/" swiftcomplete/swiftcomplete.php
-          sed -i "s/^Stable tag: .*/Stable tag: $VERSION/" swiftcomplete/README.txt
+          sed -i "s/^\s*\* Version:.*/\* Version: $VERSION/" whataddress/whataddress.php
+          sed -i "s/define('WHATADDRESS_VERSION', '[^']*');/define('WHATADDRESS_VERSION', '$VERSION');/" whataddress/whataddress.php
+          sed -i "s/^Stable tag: .*/Stable tag: $VERSION/" whataddress/README.txt
       - name: Checkout from Wordpress SVN
         run: |
-          svn co https://plugins.svn.wordpress.org/swiftcomplete "$HOME/svn" --trust-server-cert --non-interactive
+          svn co https://plugins.svn.wordpress.org/whataddress "$HOME/svn" --trust-server-cert --non-interactive
       - name: Validate release
         run: |
           if [ -d "$HOME/svn/tags/$VERSION" ]; then
@@ -52,7 +52,7 @@ jobs:
           cp -r ./assets/* "$HOME/svn/assets"
       - name: Copy to trunk
         run: |
-          cp -r ./swiftcomplete/* "$HOME/svn/trunk"
+          cp -r ./whataddress/* "$HOME/svn/trunk"
       - name: Add new files to SVN
         run: |
           pushd "$HOME/svn"
@@ -61,7 +61,7 @@ jobs:
       - name: Commit trunk
         run: |
           pushd "$HOME/svn"
-          svn ci -m "Updating trunk with release $VERSION" --username "swiftcomplete" --password "${{ secrets.WP_SVN_PASSWORD }}" --trust-server-cert --non-interactive
+          svn ci -m "Updating trunk with release $VERSION" --username "what3words" --password "${{ secrets.WP_SVN_PASSWORD }}" --trust-server-cert --non-interactive
           popd
       - name: Create release tag ${{ env.VERSION }}
         run: |
@@ -69,5 +69,5 @@ jobs:
       - name: Commit changes to SVN
         run: |
           pushd "$HOME/svn"
-          svn ci -m "$VERSION release" --username "swiftcomplete" --password "${{ secrets.WP_SVN_PASSWORD }}" --trust-server-cert --non-interactive
+          svn ci -m "$VERSION release" --username "what3words" --password "${{ secrets.WP_SVN_PASSWORD }}" --trust-server-cert --non-interactive
           popd

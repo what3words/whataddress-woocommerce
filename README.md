@@ -1,14 +1,14 @@
-![Swiftcomplete](./assets/screenshot-1.jpg)
+![whataddress](./assets/screenshot-1.jpg)
 
-# Swiftcomplete for WooCommerce
+# whataddress for WooCommerce
 
-The Swiftcomplete Plugin enhances WooCommerce checkout by providing fast and accurate address and what3words autocomplete, improving user experience and reducing delivery errors.
+The whataddress Plugin enhances WooCommerce checkout by providing fast and accurate address and what3words autocomplete, improving user experience and reducing delivery errors.
 
-## What is Swiftcomplete?
+## What is whataddress?
 
-Swiftcomplete is a software that allows you to look up and validate addresses, postcodes and coordinates. It is designed to be integrated into your address capture flow, for example on e-commerce checkout pages. Swiftcomplete is uniquely designed to return a valid address as fast as possible.
+whataddress is a software that allows you to look up and validate addresses, postcodes and coordinates. It is designed to be integrated into your address capture flow, for example on e-commerce checkout pages. whataddress is uniquely designed to return a valid address as fast as possible.
 
-## Why use Swiftcomplete?
+## Why use WhatAddress?
 
 Improves quality of address data
 
@@ -19,12 +19,12 @@ Improves quality of address data
 
 - 3p per address flat fee - choose pre-paid packs from £10.
 - Plugins available for BigCommerce and WooCommerce
-- Documentation for API set-up: click [here](https://swiftcomplete.notion.site/Swiftcomplete-Integration-Docs-1a466db17f3b80a18a63dced29d4cfb5?pvs=4)
+- Documentation for API set-up: click [here](https://developer.what3words.com/whataddress)
 
 ## Simplify your user experience
 
 - Address validation makes address-entry quicker, easier and less error-prone.
-- Swiftcomplete UI is specifically designed to match a customer with their deliverable address as quickly as possible
+- whataddress UI is specifically designed to match a customer with their deliverable address as quickly as possible
 
 ## Key Features
 
@@ -34,19 +34,19 @@ Improves quality of address data
 - Cost-effective: 3p per address flat rate (Bespoke enterprise solutions available)
 - what3words entry: included as standard
 
-![Swiftcomplete flows](./assets/screenshot-2.png)
+![whataddress flows](./assets/screenshot-2.png)
 
 ## More about what3words
 
 Find our full developer documentation here:
-[https://swiftcomplete.notion.site/Swiftcomplete-WooCommerce-plugin-for-SwiftLookup](https://swiftcomplete.notion.site/Swiftcomplete-WooCommerce-plugin-for-SwiftLookup-1a466db17f3b8018bc4ce65f85f6c852)
+[https://developer.what3words.com/tutorial/whataddress-autocomplete-woocommerce](https://developer.what3words.com/tutorial/whataddress-autocomplete-woocommerce)
 
 You can learn more about our privacy policy here:
-[https://www.swiftcomplete.com/privacy/](https://www.swiftcomplete.com/privacy/)
+[https://what3words.com/whataddress/privacy](https://what3words.com/whataddress/privacy)
 
 ## Versioning
 
-- **Single source of truth:** The plugin version is set in `swiftcomplete/swiftcomplete.php` in two places (WordPress header `Version:` and constant `SWIFTCOMPLETE_VERSION`) and in `swiftcomplete/README.txt` as `Stable tag:`. Keep these in sync.
+- **Single source of truth:** The plugin version is set in `whataddress/whataddress.php` in two places (WordPress header `Version:` and constant `WHATADDRESS_VERSION`) and in `whataddress/README.txt` as `Stable tag:`. Keep these in sync.
 - **Releases:** Use [semantic versioning](https://semver.org/) (e.g. `2.0.1`). To release:
   1. Bump the version in the plugin file and README.txt (or rely on the release workflow to set it from the tag).
   2. Commit, push, then create and push a tag: `git tag v2.0.1 && git push origin v2.0.1`
@@ -54,4 +54,4 @@ You can learn more about our privacy policy here:
 
 ## Get in touch with us
 
-Have any questions? Want to learn more about how the Swiftcomplete plugin works? Get in touch with us at [support@swiftcomplete.com](mailto:support@swiftcomplete.com).
+Have any questions? Want to learn more about how the whataddress plugin works? Get in touch with us at [support@what3words.com](mailto:support@what3words.com).
