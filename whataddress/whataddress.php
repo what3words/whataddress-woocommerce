@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name: whataddress for WooCommerce
+ * Plugin Name: whataddress - Address Lookup for WooCommerce
  * Plugin URI: https://developer.what3words.com/tutorial/whataddress-autocomplete-woocommerce
-* Version: 1.0.0
+ * Version: 1.0.0
  * Description: whataddress Plugin for WooCommerce
  * Author: whataddress
  * Author URI: https://what3words.com/whataddress

@@ -1,6 +1,6 @@
-=== whataddress for WooCommerce ===
+=== whataddress - Address Lookup for WooCommerce ===
 Contributors: what3words
-Tags: whataddress, address validator, what3words, WooCommerce, autocomplete
+Tags: whataddress, address autocomplete, what3words, WooCommerce, autocomplete
 Requires at least: 5.0
 Tested up to: 6.9
 Stable tag: 1.0.0

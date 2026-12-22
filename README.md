@@ -1,6 +1,6 @@
 ![whataddress](./assets/screenshot-1.jpg)
 
-# whataddress for WooCommerce
+# whataddress - Address Lookup for WooCommerce
 
 The whataddress Plugin enhances WooCommerce checkout by providing fast and accurate address and what3words autocomplete, improving user experience and reducing delivery errors.
 
