@@ -28,13 +28,9 @@ Improves quality of address data
 
 ## Key Features
 
-- Fast: Operates with low latency
-- Comprehensive: Combines high quality geospatial databases and multi-residence addresses for best possible address matching.
-- Easy to use: Simple, effective user interface
-- Cost-effective: 3p per address flat rate (Bespoke enterprise solutions available)
-- what3words entry: included as standard
-
-![whataddress flows](./assets/screenshot-2.png)
+- Suggest validated addresses at checkout as customers type a street name, postcode or full address
+- Let customers look up their delivery address using a what3words address
+- Automatically fill the checkout address fields with a validated address when customers select a suggestion
 
 ## More about what3words
 

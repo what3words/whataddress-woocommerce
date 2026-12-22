@@ -8,15 +8,13 @@ Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-whataddress is designed to be integrated into your address capture flow, for example on e-commerce checkout pages. 
+Add address autocomplete to your WooCommerce checkout so customers can enter their delivery address with less typing. whataddress suggests validated addresses as customers type and fills in the checkout fields when they choose a match. Customers can also search using a what3words address.
 
 ## Key Features
 
-* Fast: Operates with low latency
-* Comprehensive: Combines high quality geospatial databases and multi*residence addresses for best possible address matching.
-* Easy to use: Simple, effective user interface
-* Cost-effective: Credit packs from £10 (3p per address) (Bespoke enterprise solutions available)
-* what3words entry: included as standard
+* Suggest validated addresses at checkout as customers type a street name, postcode or full address
+* Let customers look up their delivery address using a what3words address
+* Automatically fill the checkout address fields with a validated address when customers select a suggestion
 
 == Installation ==
 
@@ -52,11 +50,9 @@ Have any questions? Want to learn more about how the whataddress plugin works? G
 
 == Screenshots ==
 
-1. whataddress
-2. whataddress Address flow
-3. whataddress - Input Flow - Postcode
-4. whataddress - Input Flow - Street Address
-5. whataddress - Input Flow - what3words address
+1. whataddress - Input Flow - Postcode
+2. whataddress - Input Flow - what3words address
+3. whataddress Address flow
 
 == Changelog ==
 
