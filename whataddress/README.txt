@@ -2,13 +2,13 @@
 Contributors: what3words
 Tags: whataddress, address autocomplete, what3words, WooCommerce, autocomplete
 Requires at least: 5.0
-Tested up to: 6.9
+Tested up to: 7.2
 Stable tag: 1.0.0
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Add address autocomplete to your WooCommerce checkout so customers can enter their delivery address with less typing. whataddress suggests validated addresses as customers type and fills in the checkout fields when they choose a match. Customers can also search using a what3words address.
+Validate addresses instantly. Improve your address data quality & reduce failed deliveries.
 
 ## Key Features
 

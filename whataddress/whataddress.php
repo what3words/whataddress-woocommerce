@@ -3,7 +3,7 @@
  * Plugin Name: whataddress - Address Lookup for WooCommerce
  * Plugin URI: https://developer.what3words.com/tutorial/whataddress-autocomplete-woocommerce
  * Version: 1.0.0
- * Description: whataddress Plugin for WooCommerce
+ * Description: Validate addresses instantly. Improve your address data quality & reduce failed deliveries.
  * Author: whataddress
  * Author URI: https://what3words.com/whataddress
  * Requires at least: 5.0
